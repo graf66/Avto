@@ -17,7 +17,7 @@ public class Main {
         // Запрашиваем значение мощность двигателя
         System.out.print("Введите  мощность двигателя: ");
         String engine_power = scanner.nextLine();
-        car.getEngine_power(engine_power);
+        car.setEngine_power(Integer.parseInt(engine_power));
 
         // Запрашиваем значение тип кузова
         System.out.print("Введите тип кузова: ");
@@ -27,7 +27,7 @@ public class Main {
         // Запрашиваем значение максимальная скорость
         System.out.print("Введите максимальная скорость: ");
         String Maximum_speed = scanner.nextLine();
-        car.getMaximum_speed(Maximum_speed);
+        car.setMaximum_speed(Integer.parseInt(Maximum_speed));
 
         // Запрашиваем значение цвет
         System.out.print("Введите цвет: ");
