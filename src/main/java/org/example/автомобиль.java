@@ -68,16 +68,16 @@ public class автомобиль {
         return color;
     }
 
-    public int getMaximum_speed() {
-        return maximum_speed;
+    public int getMaximum_speed(String maximum_speed) {
+        return this.maximum_speed;
     }
 
     public String getBody_type() {
         return body_type;
     }
 
-    public int getEngine_power() {
-        return engine_power;
+    public int getEngine_power(String engine_power) {
+        return this.engine_power;
     }
 
     public String getName() {
