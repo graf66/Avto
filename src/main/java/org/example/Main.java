@@ -27,19 +27,22 @@ public class Main {
         // Запрашиваем значение максимальная скорость
         System.out.print("Введите максимальная скорость: ");
         String maximum_speed = scanner.nextLine();
-        //car.setMaximum_speed(int maximum_speed));
+        //int maximumSpeed = car.maximum_speed;
 
         // Запрашиваем значение цвет
         System.out.print("Введите цвет: ");
         String color = scanner.nextLine();
         //car.setColor(String color);
 
+        // Выводим всю информацию об объекте
+       //System.out.println(name);
+        System.out.println(car.div());
+       //System.out.println(body_type);
+        //System.out.println(color);
+        //System.out.println(bip);
 
-//        // Выводим всю информацию об объекте
-//        System.out.println("Сложение: " + car.add());
-//        System.out.println("Вычитание: " + car.subtract());
-//        System.out.println("Умножение: " + car.multiply());
-//        System.out.println("Деление: " + car.divide());
+
+
     }
 
 }
