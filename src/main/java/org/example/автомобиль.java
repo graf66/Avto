@@ -84,22 +84,6 @@ public class автомобиль {
         return name;
     }
 
-    public boolean div() {
-        //if (maximum_speed >= 100 && maximum_speed <= 200);
-        //else {
-        // boolean bip;
-        //System.out.println("БИП-БИП");
-        //}
-        //if (maximum_speed < 100) ;
-        //else {
-        //boolean bip;
-        // System.out.println("ВВУУУУУИИИИУУУУУУУУУ");
-        //}
-        if (maximum_speed > 100) ;
-        else {
-            boolean bip;
-            System.out.println("ВРУМ-ВРУМ");
-        }
-    }
+
 }
 

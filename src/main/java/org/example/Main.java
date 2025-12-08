@@ -34,12 +34,16 @@ public class Main {
         String color = scanner.nextLine();
         //car.setColor(String color);
 
-        // Выводим всю информацию об объекте
-       //System.out.println(name);
-        System.out.println(car.div());
-       //System.out.println(body_type);
-        //System.out.println(color);
-        //System.out.println(bip);
+
+        // Логика выводимых звуков
+        System.out.print("\nЗвук машины: ");
+        if (car.getMaximum_speed() < 100) {
+            car.bip();
+        } else if (car.getMaximum_speed() <= 200) {
+            car.vrum();
+        } else {
+            car.vuuu();
+        }
 
 
 
